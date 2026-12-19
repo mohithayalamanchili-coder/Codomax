@@ -1,0 +1,146 @@
+# Module 04 – Ethical Hacking & Vulnerability Assessment
+
+**Internship:** Codomax Digital Solutions  
+**Domain:** Cybersecurity  
+**Module:** 04
+
+## 1. Introduction
+
+Ethical Hacking is the authorized process of identifying security weaknesses in computer systems, networks, and applications. It helps organizations improve their security and protect sensitive information.
+
+## 2. Ethical Hacking Lifecycle
+
+The ethical hacking lifecycle consists of several stages:
+
+1. **Reconnaissance:** Collect information about the authorized target.
+2. **Scanning:** Identify available systems and possible security weaknesses.
+3. **Enumeration:** Gather detailed information about discovered services and resources.
+4. **Vulnerability Assessment:** Identify and analyze potential vulnerabilities.
+5. **Reporting:** Document findings and suggest security improvements.
+
+## 3. Asset Discovery
+
+Asset discovery is the process of identifying and listing an organization's digital assets.
+
+Examples:
+- Computers and servers
+- Websites and applications
+- Network devices
+- Databases
+- Cloud resources
+
+## 4. Vulnerability Assessment
+
+A vulnerability assessment is a systematic process of identifying, analyzing, and prioritizing security weaknesses.
+
+Main steps:
+- Identify assets.
+- Discover possible vulnerabilities.
+- Analyze security risks.
+- Prioritize vulnerabilities.
+- Recommend solutions.
+
+## 5. Threat Modeling
+
+Threat modeling is the process of identifying potential threats and understanding how they may affect a system.
+
+It helps developers and security professionals design better security controls.
+
+## 6. CVE and CVSS
+
+**CVE (Common Vulnerabilities and Exposures):**
+
+CVE provides standardized identifiers for publicly known cybersecurity vulnerabilities.
+
+**CVSS (Common Vulnerability Scoring System):**
+
+CVSS is used to measure the severity of security vulnerabilities.
+
+Common severity categories:
+- None
+- Low
+- Medium
+- High
+- Critical
+
+## 7. Credential Testing and Password Security
+
+Credential testing evaluates authentication security in an authorized environment.
+
+Good password security practices:
+- Use strong and unique passwords.
+- Avoid common passwords.
+- Enable multi-factor authentication.
+- Store passwords using secure password hashing.
+- Apply account lockout or rate-limiting protections.
+
+## 8. Vulnerability Prioritization
+
+Vulnerability prioritization helps decide which security issues should be fixed first.
+
+Factors include:
+- Severity
+- Potential impact
+- Exploitability
+- Asset importance
+- Exposure of the affected system
+
+## 9. Scanning vs Penetration Testing
+
+**Vulnerability Scanning:** Automatically identifies potential security weaknesses.
+
+**Penetration Testing:** Authorized security testing that evaluates whether identified weaknesses can be exploited and what their impact could be.
+
+## 10. Vulnerability Assessment Lab
+
+The assessment workflow:
+
+1. Reconnaissance
+2. Enumeration
+3. Identify vulnerabilities
+4. Assess risks
+5. Recommend remediation
+
+All testing must be performed only in an authorized environment.
+
+## 11. Vulnerability Assessment Report
+
+A professional report should include:
+
+- Project and assessment details
+- Scope of testing
+- Identified vulnerabilities
+- Risk classification
+- Evidence and observations
+- Potential impact
+- Remediation recommendations
+
+## 12. Remediation Plan
+
+Remediation means fixing identified security weaknesses.
+
+Examples:
+- Update outdated software.
+- Enforce strong password policies.
+- Apply proper access controls.
+- Remove unnecessary services.
+- Enable security monitoring.
+- Apply security patches.
+
+## 13. Learning Outcomes
+
+Through this module, I learned about:
+
+- Ethical hacking lifecycle.
+- Asset discovery and enumeration.
+- Vulnerability assessment.
+- Threat modeling.
+- CVE and CVSS.
+- Password security.
+- Vulnerability prioritization.
+- Scanning versus penetration testing.
+- Vulnerability reporting and remediation.
+
+## 14. Conclusion
+
+This module introduces the fundamentals of ethical hacking and vulnerability assessment. It helps understand how security weaknesses are identified, evaluated, prioritized, and addressed through proper security practices.
